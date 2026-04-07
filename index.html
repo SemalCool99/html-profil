@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Pribadi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            padding: 40px;
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .profile-photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #667eea;
+            margin-bottom: 20px;
+            background: #f0f0f0;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+
+        .subtitle {
+            color: #667eea;
+            font-size: 16px;
+            margin-bottom: 25px;
+            font-weight: 500;
+        }
+
+        .biodata {
+            text-align: left;
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+        }
+
+        .biodata-item {
+            margin-bottom: 12px;
+            line-height: 1.6;
+        }
+
+        .biodata-label {
+            font-weight: bold;
+            color: #667eea;
+            display: inline-block;
+            min-width: 100px;
+        }
+
+        .biodata-value {
+            color: #555;
+        }
+
+        .about {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            padding: 0 10px;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            width: 100%;
+            margin-top: 30px;
+        }
+
+        footer p {
+            font-size: 14px;
+        }
+
+        .social-links {
+            margin-top: 15px;
+        }
+
+        .social-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 14px;
+        }
+
+        .social-links a:hover {
+            color: #667eea;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Foto Profil -->
+        <img src="https://via.placeholder.com/150" alt="Foto Profil" class="profile-photo">
+        
+        <!-- Nama dan Subtitle -->
+        <h1>Nama Lengkap Anda</h1>
+        <p class="subtitle">Web Developer & Designer</p>
+        
+        <!-- Biodata Singkat -->
+        <div class="biodata">
+            <div class="biodata-item">
+                <span class="biodata-label">Nama:</span>
+                <span class="biodata-value">Nama Lengkap Anda</span>
+            </div>
+            <div class="biodata-item">
+                <span class="biodata-label">Email:</span>
+                <span class="biodata-value">email@contoh.com</span>
+            </div>
+            <div class="biodata-item">
+                <span class="biodata-label">Telepon:</span>
+                <span class="biodata-value">+62 812 3456 7890</span>
+            </div>
+            <div class="biodata-item">
+                <span class="biodata-label">Alamat:</span>
+                <span class="biodata-value">Jakarta, Indonesia</span>
+            </div>
+            <div class="biodata-item">
+                <span class="biodata-label">Website:</span>
+                <span class="biodata-value">www.contoh.com</span>
+            </div>
+        </div>
+        
+        <!-- Tentang Saya -->
+        <p class="about">
+            Halo! Saya adalah seorang profesional yang bersemangat dalam bidang teknologi dan desain. 
+            Saya senang belajar hal-hal baru dan menciptakan solusi kreatif untuk berbagai tantangan.
+        </p>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Nama Lengkap Anda. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#">LinkedIn</a>
+            <a href="#">GitHub</a>
+            <a href="#">Instagram</a>
+        </div>
+    </footer>
+</body>
+</html>
